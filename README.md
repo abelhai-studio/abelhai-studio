@@ -1,6 +1,6 @@
 ### Hi, I'm Artem 👋
 
-Founder of **[Automate-AI](https://automate-ai.pt)**. I design and ship AI-powered automation for SMEs in Portugal and beyond, built on n8n, LLM APIs and AI agents.
+Founder of **[Abelhai](https://abelhai.com)**. I design and ship AI-powered automation for SMEs in Portugal and beyond, built on n8n, LLM APIs and AI agents.
 
 I also build and run my own SaaS: **[FrostBanner](https://frostbanner.com)**, a cookie-consent platform on Cloudflare Workers + D1, with billing through Paddle.
 
@@ -16,6 +16,6 @@ I also build and run my own SaaS: **[FrostBanner](https://frostbanner.com)**, a 
 
 🤖 Private: an autonomous n8n + Claude pipeline that generates, QA-checks and drafts Etsy listings daily, plus a Node/Express service it calls for pattern generation.
 
-**Currently:** open to remote AI Automation / AI Agents roles alongside running Automate-AI.
+**Currently:** open to remote AI Automation / AI Agents roles alongside running Abelhai.
 
-📫 automate.pt@gmail.com · [automate-ai.pt](https://automate-ai.pt) · [LinkedIn](https://www.linkedin.com/in/artem-galyeyev/)
+📫 hello@abelhai.com · [abelhai.com](https://abelhai.com) · [LinkedIn](https://www.linkedin.com/in/artem-galyeyev/)
