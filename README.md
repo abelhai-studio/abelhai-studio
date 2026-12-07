@@ -8,9 +8,9 @@ I also build and run my own SaaS: **[FrostBanner](https://frostbanner.com)**, a 
 
 **Featured**
 
-🛠 [n8n-self-healing-etl](https://github.com/automatept-ai-pt/n8n-self-healing-etl): production ETL pipeline (Cloudflare D1 → PostgreSQL → Telegram KPI report) that repairs itself. On failure, n8n wakes a self-hosted AI agent that diagnoses, fixes and re-runs the workflow through the n8n MCP server. Tested in production: broken SQL fixed in ~25 s with no human input.
+🛠 [n8n-self-healing-etl](https://github.com/abelhai-studio/n8n-self-healing-etl): production ETL pipeline (Cloudflare D1 → PostgreSQL → Telegram KPI report) that repairs itself. On failure, n8n wakes a self-hosted AI agent that diagnoses, fixes and re-runs the workflow through the n8n MCP server. Tested in production: broken SQL fixed in ~25 s with no human input.
 
-🔗 [n8n-linkedin-content-automation](https://github.com/automatept-ai-pt/n8n-linkedin-content-automation): Claude drafts LinkedIn posts from a Notion queue, I approve them in Telegram, Brave Search researches topics when the queue is empty.
+🔗 [n8n-linkedin-content-automation](https://github.com/abelhai-studio/n8n-linkedin-content-automation): Claude drafts LinkedIn posts from a Notion queue, I approve them in Telegram, Brave Search researches topics when the queue is empty.
 
 🍪 [FrostBanner](https://frostbanner.com): GDPR cookie-consent SaaS, from code to billing to monitoring.
 
